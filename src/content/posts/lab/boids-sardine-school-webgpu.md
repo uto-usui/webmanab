@@ -21,7 +21,7 @@ draft: false
 
 [別のタブで開く](https://labobal.dev/nature-school/) / [コードを見る（GitHub）](https://github.com/uto-usui/laboobal-dev/tree/master/src/demos/nature-school)
 
-WebGPU が使えるブラウザで動きます。WebGPU が使えないブラウザや、GPU を使えない環境では、デモの場所に「このブラウザは WebGPU に対応していません」と出ます。
+WebGPU が使えるブラウザで動きます。
 
 The Nature of Code（Daniel Shiffman、2024 年版）の章の考え方を、自然の 1 場面にして WebGPU で動かすシリーズの 1 本で、この記事は 5 章「自律エージェント」を扱います。2 枚のバッファを交互につかい、固定の刻みで 1 歩ずつ進める組み立ては、シリーズのほかの記事でも同じで、この記事の最後の「WebGPU で 1/60 秒ずつ進める」に書いています。
 

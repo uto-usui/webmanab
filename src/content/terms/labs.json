@@ -87,7 +87,7 @@
     "id": 331,
     "name": "noise",
     "slug": "noise",
-    "count": 1
+    "count": 2
   },
   {
     "id": 317,
@@ -165,12 +165,12 @@
     "id": 368,
     "name": "WebGPU",
     "slug": "webgpu",
-    "count": 7
+    "count": 8
   },
   {
     "id": 369,
     "name": "WGSL",
     "slug": "wgsl",
-    "count": 7
+    "count": 8
   }
 ]

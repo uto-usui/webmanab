@@ -21,7 +21,7 @@ draft: false
 
 [別のタブで開く](https://labobal.dev/nature-grove/) / [コードを見る（GitHub）](https://github.com/uto-usui/laboobal-dev/tree/master/src/demos/nature-grove)
 
-WebGPU で描いています。WebGPU が使えないブラウザでは、デモの中に「このデモには WebGPU が必要です」と出ます。
+WebGPU で描いています。
 
 右上の「次に植える木」を開くと、「芽の分岐」（芽がおもに 2 本に分かれるか、3 本に分かれるか）と、枝の角度（18〜42 度）を変えられます。変えた値は次に植える木からつかい、すでに植えた木は変えません。Enter か Space でも、見えている地面の空いたところに 1 本ずつ植えられます。木は 12 本までで、13 本目を植えると、いちばん古い木が薄くなって消えます。
 

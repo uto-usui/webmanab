@@ -20,7 +20,7 @@ draft: false
 
 [別のタブで開く](https://labobal.dev/nature-snow-bough/) / [コードを見る（GitHub）](https://github.com/uto-usui/laboobal-dev/tree/master/src/demos/nature-snow-bough)
 
-WebGPU が使えるブラウザで動きます。使えないブラウザでは、同じ枝と雪を Canvas 2D で描いた静止画と、WebGPU 対応ブラウザが必要だという一行の案内を出します。右上の設定で、雪の留まりやすさを変えられます。
+WebGPU が使えるブラウザで動きます。右上の設定で、雪の留まりやすさを変えられます。
 
 The Nature of Code（Daniel Shiffman、2024 年版）の章の考え方を、自然の 1 場面にして WebGPU で動かすシリーズの 1 本で、この記事は 6 章「物理ライブラリ」を扱います。固定の刻みで 1 歩ずつ進める組み立ては、[イワシの群れの記事](https://webmanab.com/lab/boids-sardine-school-webgpu/)の「WebGPU で 1/60 秒ずつ進める」と同じです。
 

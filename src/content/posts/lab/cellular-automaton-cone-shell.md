@@ -20,7 +20,7 @@ draft: false
 
 [別のタブで開く](https://labobal.dev/nature-shell/) / [コードを見る（GitHub）](https://github.com/uto-usui/laboobal-dev/tree/master/src/demos/nature-shell)
 
-デモは WebGPU が使えるブラウザで動きます。使えないブラウザでは、暗い背景に「このブラウザは WebGPU に対応していません」と出ます。
+デモは WebGPU が使えるブラウザで動きます。
 
 The Nature of Code（Daniel Shiffman、2024 年版）の章の考え方を、自然の 1 場面にして WebGPU で動かすシリーズの 1 本で、この記事は 7 章「セル・オートマトン」を扱います。
 

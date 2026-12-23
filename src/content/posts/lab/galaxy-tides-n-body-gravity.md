@@ -20,7 +20,7 @@ draft: false
 
 [別のタブで開く](https://labobal.dev/nature-galaxy-tides/) / [コードを見る（GitHub）](https://github.com/uto-usui/laboobal-dev/tree/master/src/demos/nature-galaxy-tides)
 
-WebGPU をつかっています。WebGPU が使えないブラウザでは、デモの中に「このブラウザは WebGPU に対応していません」と出ます。
+WebGPU をつかっています。
 
 The Nature of Code（Daniel Shiffman、2024 年版）の章の考え方を、自然の 1 場面にして WebGPU で動かすシリーズの 1 本で、この記事は 2 章「力」を扱います。compute shader で 2 枚のバッファを交互につかい、固定の刻みで 1 歩ずつ進める組み立ては、シリーズで共通です。[イワシの群れの記事](https://webmanab.com/lab/boids-sardine-school-webgpu/)の「WebGPU で 1/60 秒ずつ進める」に書いています。
 
