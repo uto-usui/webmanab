@@ -16,6 +16,8 @@ const TAGS = [
   'wcag22aa',
   'best-practice',
 ]
+// 本文のリンクには下線を引かないと決めている（docs/a11y.md の A11Y-22）
+const DECLINED_RULES = ['link-in-text-block']
 const WIDTHS = [
   { width: 1080, height: 900 },
   { width: 375, height: 812 },
@@ -34,7 +36,7 @@ const TARGETS: Target[] = [
   { key: 'term', path: '/tips/29/' },
   { key: 'tip-a', path: '/tip/method-control/' },
   { key: 'tip-b', path: '/tip/sass-pickup/' },
-  // 段落の中にリンクがある記事（link-in-text-block、A11Y-22）。旧サイトの 9 ページにはなかったので足した
+  // 段落の中にリンクがある記事。旧サイトの 9 ページにはなかったので足した
   { key: 'tip-c', path: '/tip/genymotion/' },
   { key: 'clip', path: '/clip/2016-jsconf-is/' },
   { key: 'lab', path: '/lab/createjs-node-motion/' },
@@ -132,7 +134,10 @@ for (const viewport of WIDTHS) {
           }
           await page.waitForTimeout(1500)
           await target.open?.(page)
-          const result = await new AxeBuilder({ page }).withTags(TAGS).analyze()
+          const result = await new AxeBuilder({ page })
+            .withTags(TAGS)
+            .disableRules(DECLINED_RULES)
+            .analyze()
           const metrics = await collectMetrics(page)
           save({
             axeCore: result.testEngine.version,

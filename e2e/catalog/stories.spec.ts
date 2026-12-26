@@ -8,6 +8,8 @@ import { loadStories, openStory } from './story'
 // best-practice はページの構造を見るものが多いので 08 のページ単位の検査だけが拾う（08 の 2.7）
 const TAGS = ['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa', 'wcag22aa']
 const PAGE_LEVEL_RULES = ['document-title', 'html-has-lang']
+// 本文のリンクには下線を引かないと決めている（docs/a11y.md の A11Y-22）
+const DECLINED_RULES = ['link-in-text-block']
 
 // steps のあとの状態の確かめ。こちらは失敗したらテストを落とす（07 の 12 章）
 const checks: Record<string, (page: Page) => Promise<void>> = {
@@ -131,7 +133,7 @@ for (const story of loadStories()) {
     const result = await new AxeBuilder({ page })
       .include('.default-layout')
       .withTags(TAGS)
-      .disableRules(PAGE_LEVEL_RULES)
+      .disableRules([...PAGE_LEVEL_RULES, ...DECLINED_RULES])
       .analyze()
     // a11y は報告だけ。違反があってもテストは落とさない（07 の 10.2）
     const violations = result.violations.map((v) => ({

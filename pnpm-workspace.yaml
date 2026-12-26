@@ -4,6 +4,9 @@ onlyBuiltDependencies:
 ignoredBuiltDependencies:
   # sass の watch 用。ビルドでは使わない
   - '@parcel/watcher'
+overrides:
+  # postcss-html、linkedom、svgo の依存の先が、修正版のない domutils 3 を求める。どれも 4 を求めるようになったら外す
+  domutils: 4.1.2
 auditConfig:
   ignoreGhsas:
     # stylelint > micromatch > braces。修正版がまだなく、lint でしか使わない

@@ -1,5 +1,5 @@
 {
-  "axeCore": "4.14.0",
+  "axeCore": "4.14.1",
   "measuredAt": "2026-10-27",
   "source": "新サイト（pnpm build のあと astro preview）",
   "pages": {
@@ -25,9 +25,7 @@
       "color-contrast": 5,
       "heading-order": 3
     },
-    "tip-c@1080": {
-      "link-in-text-block": 4
-    },
+    "tip-c@1080": {},
     "home@375": {},
     "list@375": {},
     "term@375": {},
@@ -53,7 +51,6 @@
       "heading-order": 3
     },
     "tip-c@375": {
-      "link-in-text-block": 4,
       "target-size": 2
     }
   },
@@ -138,6 +135,11 @@
       "date": "2026-10-27",
       "what": "menu@1080 と menu@375 に landmark-one-main 1 と page-has-heading-one 1 を足した（A11Y-23）",
       "why": "メニューを開いている間は外の header と main を inert にした（A11Y-13）ので、開いた状態を測る menu では main と h1 が見えなくなる。メニューを開いている間は外を操作させない意図どおりなので直さない"
+    },
+    {
+      "date": "2026-12-26",
+      "what": "axe-core を 4.14.1 に上げ、link-in-text-block（A11Y-22）を測るルールから外した。2 か所の件数を消した。ほかの件数は 4.14.0 と同じ",
+      "why": "本文のリンクには下線を引かないと作者が決めたため（docs/a11y.md の A11Y-22）"
     }
   ]
 }
