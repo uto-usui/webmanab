@@ -1,5 +1,5 @@
 {
-  "axeCore": "4.14.0",
+  "axeCore": "4.14.1",
   "measuredAt": "2026-10-27",
   "source": "pnpm test:catalog（ローカルの macOS。CI で最初に回したら置き直す）",
   "pages": {
@@ -100,15 +100,9 @@
       "color-contrast": 4
     },
     "entry-content/elements@1080": {},
-    "entry-content/elements@1480": {
-      "link-in-text-block": 2
-    },
-    "entry-content/elements@375": {
-      "link-in-text-block": 2
-    },
-    "entry-content/elements@768": {
-      "link-in-text-block": 2
-    },
+    "entry-content/elements@1480": {},
+    "entry-content/elements@375": {},
+    "entry-content/elements@768": {},
     "entry-content/raw-html@1080": {},
     "entry-content/raw-html@1480": {},
     "entry-content/raw-html@375": {},
@@ -345,6 +339,11 @@
       "date": "2026-10-27",
       "what": "#56 で足した story を基準に入れた。entry-content/code-hover の color-contrast 4（A11Y-04、コードの色）と entry-head/updated@375 の target-size 2（A11Y-08、記事の上のタグの高さ）",
       "why": "どちらも追跡一覧にある段階 3 の違反で、作者の判断待ち。story を足したときに基準へ入れていなかった"
+    },
+    {
+      "date": "2026-12-26",
+      "what": "axe-core を 4.14.1 に上げ、link-in-text-block（A11Y-22）を測るルールから外した。3 か所の件数を消した。ほかの件数は 4.14.0 と同じ",
+      "why": "本文のリンクには下線を引かないと作者が決めたため（docs/a11y.md の A11Y-22）"
     }
   ]
 }
